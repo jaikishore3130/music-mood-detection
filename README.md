@@ -19,8 +19,3 @@ AI-based system to detect the mood of songs using:
 - Librosa
 - Streamlit
 
-## ▶️ Run Locally
-
-```bash
-pip install -r requirements.txt
-streamlit run app.py
